@@ -1,0 +1,52 @@
+body{
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    position: relative;
+    width: 100vh;
+    height: 100vh;
+    justify-content: center;
+    padding-top: 50vh;
+    /* width: 300px;
+    height: 500px; */
+}
+/* 
+.gif{
+    margin-right: 2000vh;
+} */
+
+button{
+    padding: 12px 12px;
+    font-size: 18px;
+    border-radius: 6px;
+    margin-top: 10vh;
+    margin-left: 5vh;
+}
+
+img{
+    position:relative;
+    margin-left: 10vh;
+    margin-right: 5vh;
+}
+
+/* Styling the id */
+#yes {
+    background-color: rgb(110, 255, 105);
+    color: white;
+    margin-left: 20px;
+    position: center;
+}
+
+#no {
+    background-color: rgb(255, 8, 8);
+    color: white;
+    /* position: absolute; */
+    margin-left: 20px;
+    top: 0;
+    left: 0;
+}
